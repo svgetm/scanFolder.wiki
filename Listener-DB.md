@@ -1,4 +1,4 @@
-
+```
 @Component(ScanFolderDbListener.NAME)
 public class ScanFolderDbListener {
     public static final String NAME = "cmec_ScanFolderDbListener";
@@ -24,3 +24,4 @@ public class ScanFolderDbListener {
         }
     }
 }
+```
